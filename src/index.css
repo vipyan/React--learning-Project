@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Theme tokens — port of perch-angular-boilerplate/src/theme/theme-variables.scss.
+   The Angular app used Bootstrap's primary blue (#0073dd); we expose it here so
+   utilities like `bg-primary`, `text-primary`, `border-primary` work. */
+@theme {
+  --color-primary: #0073dd;
+  --color-primary-hover: #005fb6;
+  --color-danger: #dc3545;
+  --color-success: #28a745;
+}
+
+html, body, #root {
+  height: 100%;
+}
